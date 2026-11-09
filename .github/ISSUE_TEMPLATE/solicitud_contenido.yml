@@ -1,0 +1,31 @@
+name: Solicitud de contenido o cambios
+description: Sugiere cambios, adiciones de código o reporta correcciones para los scripts SQL.
+title: "Solicitud: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: archivo_sql
+    attributes:
+      label: Archivo .sql afectado
+      description: ¿A cuál archivo .sql deseas sugerir contenido o cambios?
+      placeholder: ej. 02_datos.sql
+    validations:
+      required: true
+
+  - type: textarea
+    id: descripcion_cambio
+    attributes:
+      label: Descripción del cambio
+      description: Explica detalladamente qué código o mejora deseas agregar.
+      placeholder: Deja un comentario aquí...
+    validations:
+      required: true
+
+  - type: input
+    id: numero_linea
+    attributes:
+      label: Número de línea aproximado
+      description: ¿En qué línea(s) debe ser ubicado(s) tu(s) texto(s) o código?
+      placeholder: ej. Línea 45 a 50
+    validations:
+      required: false
