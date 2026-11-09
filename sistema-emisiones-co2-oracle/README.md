@@ -1,4 +1,4 @@
-# Sistema de Monitoreo de Emisiones CO2 - Parque Automotor
+# proyecto-gestion-informacion-co2 - Parque Automotor
 
 Si no sabes crear un Pull Request usa: [Crear una Issue para solicitudes de contenido](https://github.com/AndresAnchicoB/proyecto-gestion-informacion-co2/issues/new?template=solicitud_contenido.yml)
 
