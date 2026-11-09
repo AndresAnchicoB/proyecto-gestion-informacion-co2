@@ -1,31 +1,49 @@
-name: Solicitud de contenido o cambios
-description: Sugiere cambios, adiciones de código o reporta correcciones para los scripts SQL.
-title: "Solicitud: "
+name: Integrar código SQL
+description: Sugiere consultas, scripts o bloques DDL/DML para integrar en el proyecto.
+title: "Solicitud SQL: "
 labels: ["enhancement"]
 body:
   - type: input
     id: archivo_sql
     attributes:
-      label: Archivo .sql afectado
-      description: ¿A cuál archivo .sql deseas sugerir contenido o cambios?
-      placeholder: ej. 02_datos.sql
+      label: Archivo .sql afectado *
+      description: ¿A cuál archivo .sql deseas sugerir contenido?
+      placeholder: ej. 01_modelo_fisico.sql, 02_datos.sql o 03_consultas.sql
     validations:
       required: true
 
   - type: textarea
-    id: descripcion_cambio
+    id: numero_linea
     attributes:
-      label: Descripción del cambio
-      description: Explica detalladamente qué código o mejora deseas agregar.
-      placeholder: Deja un comentario aquí...
+      label: Número de línea *
+      description: ¿En qué línea(s) debe(n) ser ubicado(s) tu(s) sentencia(s)?
+      placeholder: ej. Línea 45 a 60
     validations:
       required: true
 
-  - type: input
-    id: numero_linea
+  - type: textarea
+    id: contenido_sql
     attributes:
-      label: Número de línea aproximado
-      description: ¿En qué línea(s) debe ser ubicado(s) tu(s) texto(s) o código?
-      placeholder: ej. Línea 45 a 50
+      label: Código SQL a integrar *
+      description: Copia y pega el código SQL que deseas proponer
+      placeholder: |
+        SELECT * FROM vehiculo WHERE ...
     validations:
-      required: false
+      required: true
+
+  - type: checkboxes
+    id: validaciones
+    attributes:
+      label: Validaciones obligatorias
+      description: Confirma que cumples con los requisitos antes de enviar.
+      options:
+        - label: Confirmo que el problema NO ESTÁ REPETIDO.
+          required: true
+        - label: Confirmo que el código SQL es compatible con Oracle Database 19c o superior.
+          required: true
+        - label: Confirmo que el script compila/ejecuta correctamente y respeta las restricciones de las tablas.
+          required: true
+        - label: Confirmo que estoy usando un editor estándar (como VS Code, DataGrip o SQL Developer).
+          required: true
+        - label: Confirmo que fui claro en el número de líneas indicado.
+          required: true
