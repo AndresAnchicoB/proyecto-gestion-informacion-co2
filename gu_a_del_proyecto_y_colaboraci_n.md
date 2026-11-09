@@ -1,6 +1,6 @@
 # Sistema de Monitoreo de Emisiones CO2 - Parque Automotor
 
-Si no sabes crear un Pull Request usa: [Crear una Issue para solicitudes de contenido](https://github.com/tu-usuario/tu-repositorio/issues/new)  
+Si no sabes crear un Pull Request usa: [Crear una Issue para solicitudes de contenido]([https://github.com/tu-usuario/tu-repositorio/issues/new](https://github.com/AndresAnchicoB/proyecto-gestion-informacion-co2/issues/new))  
 Para reportar errores de sintaxis o ejecución SQL usa: [Crear una Issue para errores (bugs)](https://github.com/tu-usuario/tu-repositorio/issues/new)
 
 ---
